@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.bak*
+*.spec
+*.iss
+dist/
+build/
+*.exe
+*.zip
+*.sf2
+*.sf3
+*.jar
+tools/
+soundfonts/
+MuseScore 4/

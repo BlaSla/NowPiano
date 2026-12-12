@@ -1,0 +1,998 @@
+﻿========== NOWPIANO V3 AUDIT ==========
+DATE: 11/24/2026 09:40:46
+ROOT: C:\NowPiano_V3
+
+========== ROOT FILES ==========
+d----- | 1 bytes | app
+d----- | 1 bytes | assets
+d----- | 1 bytes | build
+d----- | 1 bytes | dist
+d----- | 1 bytes | docs
+d----- | 1 bytes | installer_output
+d----- | 1 bytes | models
+d----- | 1 bytes | musescore_portable_test_20261103
+d----- | 1 bytes | resources
+d----- | 1 bytes | soundfonts
+d----- | 1 bytes | tools
+d----- | 1 bytes | __pycache__
+-a---- | 29408 bytes | academy_i18n.py
+-a---- | 79943 bytes | academy_mode.py
+-a---- | 27014 bytes | curriculum_10years.py
+-a---- | 28391 bytes | lessons_db.py
+-a---- | 1814 bytes | NowPianoV3.spec
+-a---- | 1698 bytes | NowPianoV3.spec.bak
+-a---- | 1698 bytes | NowPianoV3.spec.bak_academy
+-a---- | 1328 bytes | NowPiano_V3.iss
+-a---- | 3904 bytes | run_v3.py
+-a---- | 3852 bytes | run_v3.py.bak
+-a---- | 3852 bytes | run_v3.py.bak_academy
+-a---- | 13200 bytes | solfeggio_mode.py
+-a---- | 14244 bytes | ui_themes.py
+
+========== FILE TREE ==========
+
+--- app ---
+\app\i18n.pyc | 16651 bytes
+\app\piano_qt.pyc | 219083 bytes
+\app\qt_audio.pyc | 110575 bytes
+\app\qt_midi_input.pyc | 7432 bytes
+\app\qt_midi_recorder.pyc | 12246 bytes
+\app\qt_pianoroll.pyc | 19098 bytes
+\app\qt_render.pyc | 37611 bytes
+\app\sitecustomize.py | 240 bytes
+\app\updater.py | 6931 bytes
+\app\__pycache__\sitecustomize.cpython-311.pyc | 706 bytes
+\app\__pycache__\updater.cpython-311.pyc | 14364 bytes
+
+--- assets ---
+\assets\piano.ico | 200974 bytes
+
+--- resources ---
+\resources\app_icon.ico | 200974 bytes
+\resources\app_icon.png | 481211 bytes
+\resources\app_icon_orig.ico | 150874 bytes
+\resources\app_icon_orig.png | 243515 bytes
+\resources\app_icon_v3.ico | 200974 bytes
+\resources\donate_qr.png | 55512 bytes
+
+--- models ---
+
+--- soundfonts ---
+\soundfonts\Arachno_SoundFont_Version_1.0.sf2 | 155405818 bytes
+\soundfonts\FluidR3_GM.sf2 | 148398306 bytes
+
+--- tools ---
+\tools\audiveris\Audiveris.exe | 536576 bytes
+\tools\audiveris\app\.package | 9 bytes
+\tools\audiveris\app\angus-activation-2.0.2.jar | 27050 bytes
+\tools\audiveris\app\apfloat-1.10.1.jar | 556428 bytes
+\tools\audiveris\app\args4j-2.33.jar | 155379 bytes
+\tools\audiveris\app\Audiveris.cfg | 2889 bytes
+\tools\audiveris\app\Audiveris.class | 420 bytes
+\tools\audiveris\app\audiveris.jar | 5772753 bytes
+\tools\audiveris\app\bsaf-1.9.2.jar | 192640 bytes
+\tools\audiveris\app\commonmark-0.27.0.jar | 217536 bytes
+\tools\audiveris\app\commons-io-2.16.1.jar | 508826 bytes
+\tools\audiveris\app\commons-lang3-3.18.0.jar | 702952 bytes
+\tools\audiveris\app\commons-logging-1.3.5.jar | 73737 bytes
+\tools\audiveris\app\eventbus-1.4.jar | 82778 bytes
+\tools\audiveris\app\fontbox-3.0.6.jar | 1644618 bytes
+\tools\audiveris\app\github-api-1.330.jar | 711379 bytes
+\tools\audiveris\app\ij-1.54p.jar | 2586953 bytes
+\tools\audiveris\app\istack-commons-runtime-4.1.2.jar | 25788 bytes
+\tools\audiveris\app\itextpdf-5.5.13.2.jar | 2331438 bytes
+\tools\audiveris\app\jackson-annotations-2.20.jar | 79195 bytes
+\tools\audiveris\app\jackson-core-2.20.0.jar | 593063 bytes
+\tools\audiveris\app\jackson-databind-2.20.0.jar | 1688471 bytes
+\tools\audiveris\app\jai-core-1.1.3.jar | 1900631 bytes
+\tools\audiveris\app\jai-imageio-core-1.4.0.jar | 628053 bytes
+\tools\audiveris\app\jai-imageio-jpeg2000-1.4.0.jar | 489144 bytes
+\tools\audiveris\app\jakarta.activation-api-2.1.3.jar | 66514 bytes
+\tools\audiveris\app\jakarta.xml.bind-api-4.0.2.jar | 131033 bytes
+\tools\audiveris\app\jama-1.0.3.jar | 37424 bytes
+\tools\audiveris\app\javacpp-1.5.13.jar | 526511 bytes
+\tools\audiveris\app\javassist-3.28.0-GA.jar | 851531 bytes
+\tools\audiveris\app\javax.activation-api-1.2.0.jar | 56674 bytes
+\tools\audiveris\app\jaxb-api-2.3.1.jar | 128076 bytes
+\tools\audiveris\app\jaxb-core-2.3.0.1.jar | 254858 bytes
+\tools\audiveris\app\jaxb-core-4.0.5.jar | 138682 bytes
+\tools\audiveris\app\jaxb-impl-2.3.1.jar | 1099204 bytes
+\tools\audiveris\app\jaxb-runtime-4.0.5.jar | 920213 bytes
+\tools\audiveris\app\jbig2-imageio-3.0.4.jar | 143798 bytes
+\tools\audiveris\app\jcip-annotations-1.0.jar | 2254 bytes
+\tools\audiveris\app\jfreechart-1.5.6.jar | 1652288 bytes
+\tools\audiveris\app\jgoodies-common-1.8.1.jar | 37807 bytes
+\tools\audiveris\app\jgoodies-forms-1.9.0.jar | 135313 bytes
+\tools\audiveris\app\jgoodies-looks-2.7.0.jar | 400791 bytes
+\tools\audiveris\app\jgrapht-core-1.5.2.jar | 1267450 bytes
+\tools\audiveris\app\jheaps-0.14.jar | 153258 bytes
+\tools\audiveris\app\jna-5.14.0.jar | 1878533 bytes
+\tools\audiveris\app\jsr305-3.0.2.jar | 19936 bytes
+\tools\audiveris\app\leptonica-1.87.0-1.5.13-windows-x86_64.jar | 5353484 bytes
+\tools\audiveris\app\leptonica-1.87.0-1.5.13.jar | 164610 bytes
+\tools\audiveris\app\logback-classic-1.4.14.jar | 283517 bytes
+\tools\audiveris\app\logback-core-1.4.14.jar | 597229 bytes
+\tools\audiveris\app\org.apache.commons.io-2.4.jar | 175491 bytes
+\tools\audiveris\app\pdfbox-3.0.6.jar | 2058310 bytes
+\tools\audiveris\app\pdfbox-io-3.0.6.jar | 47746 bytes
+\tools\audiveris\app\proxymusic-4.0.3.jar | 540450 bytes
+\tools\audiveris\app\reflections-0.10.2.jar | 130398 bytes
+\tools\audiveris\app\slf4j-api-2.0.17.jar | 69908 bytes
+\tools\audiveris\app\tesseract-5.5.2-1.5.13-windows-x86_64.jar | 2097134 bytes
+\tools\audiveris\app\tesseract-5.5.2-1.5.13.jar | 57596 bytes
+\tools\audiveris\app\txw2-4.0.5.jar | 73266 bytes
+\tools\audiveris\app\crystal\22x22\actions\1leftarrow.png | 867 bytes
+\tools\audiveris\app\crystal\22x22\actions\1rightarrow.png | 983 bytes
+\tools\audiveris\app\crystal\22x22\actions\2leftarrow.png | 1170 bytes
+\tools\audiveris\app\crystal\22x22\actions\2rightarrow.png | 1261 bytes
+\tools\audiveris\app\crystal\22x22\actions\add_group.png | 1514 bytes
+\tools\audiveris\app\crystal\22x22\actions\agt_forum.png | 1248 bytes
+\tools\audiveris\app\crystal\22x22\actions\agt_reload.png | 1166 bytes
+\tools\audiveris\app\crystal\22x22\actions\agt_runit.png | 1476 bytes
+\tools\audiveris\app\crystal\22x22\actions\agt_softwareD.png | 1408 bytes
+\tools\audiveris\app\crystal\22x22\actions\cancel.png | 1379 bytes
+\tools\audiveris\app\crystal\22x22\actions\cdcopy.png | 1514 bytes
+\tools\audiveris\app\crystal\22x22\actions\clear_left.png | 217 bytes
+\tools\audiveris\app\crystal\22x22\actions\db_update.png | 1544 bytes
+\tools\audiveris\app\crystal\22x22\actions\documentinfo.png | 1486 bytes
+\tools\audiveris\app\crystal\22x22\actions\down.png | 846 bytes
+\tools\audiveris\app\crystal\22x22\actions\editcopy.png | 917 bytes
+\tools\audiveris\app\crystal\22x22\actions\editcut.png | 1074 bytes
+\tools\audiveris\app\crystal\22x22\actions\editdelete.png | 1324 bytes
+\tools\audiveris\app\crystal\22x22\actions\edit_add.png | 611 bytes
+\tools\audiveris\app\crystal\22x22\actions\edit_remove.png | 429 bytes
+\tools\audiveris\app\crystal\22x22\actions\exit.png | 1395 bytes
+\tools\audiveris\app\crystal\22x22\actions\fileexport.png | 1435 bytes
+\tools\audiveris\app\crystal\22x22\actions\filesave.png | 1050 bytes
+\tools\audiveris\app\crystal\22x22\actions\forward.png | 837 bytes
+\tools\audiveris\app\crystal\22x22\actions\gohome.png | 1175 bytes
+\tools\audiveris\app\crystal\22x22\actions\lin_agt_wrench.png | 1288 bytes
+\tools\audiveris\app\crystal\22x22\actions\multimedia2.png | 1145 bytes
+\tools\audiveris\app\crystal\22x22\actions\ok.png | 698 bytes
+\tools\audiveris\app\crystal\22x22\actions\redo.png | 1071 bytes
+\tools\audiveris\app\crystal\22x22\actions\reload.png | 1166 bytes
+\tools\audiveris\app\crystal\22x22\actions\stop.png | 1391 bytes
+\tools\audiveris\app\crystal\22x22\actions\tab.png | 826 bytes
+\tools\audiveris\app\crystal\22x22\actions\todo.png | 771 bytes
+\tools\audiveris\app\crystal\22x22\actions\undo.png | 1194 bytes
+\tools\audiveris\app\crystal\22x22\actions\up.png | 796 bytes
+\tools\audiveris\app\crystal\22x22\actions\view_left_right.png | 548 bytes
+\tools\audiveris\app\crystal\22x22\actions\view_text.png | 690 bytes
+\tools\audiveris\app\crystal\22x22\actions\view_top_bottom.png | 534 bytes
+\tools\audiveris\app\crystal\22x22\apps\agent.png | 938 bytes
+\tools\audiveris\app\crystal\22x22\apps\aktion.png | 1322 bytes
+\tools\audiveris\app\crystal\22x22\apps\blockdevice.png | 1346 bytes
+\tools\audiveris\app\crystal\22x22\apps\calc.png | 1014 bytes
+\tools\audiveris\app\crystal\22x22\apps\clock.png | 1475 bytes
+\tools\audiveris\app\crystal\22x22\apps\colors.png | 1324 bytes
+\tools\audiveris\app\crystal\22x22\apps\error.png | 992 bytes
+\tools\audiveris\app\crystal\22x22\apps\icons.png | 1421 bytes
+\tools\audiveris\app\crystal\22x22\apps\kedit.png | 843 bytes
+\tools\audiveris\app\crystal\22x22\apps\kfm.png | 1118 bytes
+\tools\audiveris\app\crystal\22x22\apps\kjumpingcube.png | 1164 bytes
+\tools\audiveris\app\crystal\22x22\apps\kmenuedit.png | 997 bytes
+\tools\audiveris\app\crystal\22x22\apps\lassists.png | 1322 bytes
+\tools\audiveris\app\crystal\22x22\apps\layer_input.png | 618 bytes
+\tools\audiveris\app\crystal\22x22\apps\layer_input_output.png | 874 bytes
+\tools\audiveris\app\crystal\22x22\apps\layer_output.png | 497 bytes
+\tools\audiveris\app\crystal\22x22\apps\software-development.png | 1408 bytes
+\tools\audiveris\app\crystal\22x22\devices\unmount_overlay.png | 245 bytes
+\tools\audiveris\app\crystal\22x22\filesystems\file.png | 425 bytes
+\tools\audiveris\app\crystal\22x22\filesystems\file_locked.png | 753 bytes
+\tools\audiveris\app\crystal\22x22\filesystems\folder_images.png | 1039 bytes
+\tools\audiveris\app\crystal\22x22\filesystems\folder_music.png | 1222 bytes
+\tools\audiveris\app\crystal\22x22\filesystems\trashcan_empty.png | 983 bytes
+\tools\audiveris\app\crystal\22x22\mimetypes\font_bitmap.png | 550 bytes
+\tools\audiveris\app\crystal\22x22\mimetypes\gettext.png | 920 bytes
+\tools\audiveris\app\crystal\22x22\mimetypes\log.png | 1030 bytes
+\tools\audiveris\app\crystal\22x22\mimetypes\man.png | 860 bytes
+\tools\audiveris\app\crystal\22x22\mimetypes\midi.png | 754 bytes
+\tools\audiveris\app\crystal\22x22\mimetypes\pdf.png | 956 bytes
+\tools\audiveris\app\crystal\22x22\mimetypes\shellscript.png | 814 bytes
+\tools\audiveris\app\crystal\22x22\mimetypes\trash.png | 1007 bytes
+\tools\audiveris\app\crystal\32x32\actions\1leftarrow.png | 1378 bytes
+\tools\audiveris\app\crystal\32x32\actions\1rightarrow.png | 1358 bytes
+\tools\audiveris\app\crystal\32x32\actions\2leftarrow.png | 1957 bytes
+\tools\audiveris\app\crystal\32x32\actions\2rightarrow.png | 1977 bytes
+\tools\audiveris\app\crystal\32x32\actions\add_group.png | 2150 bytes
+\tools\audiveris\app\crystal\32x32\actions\agt_forum.png | 1914 bytes
+\tools\audiveris\app\crystal\32x32\actions\agt_reload.png | 2004 bytes
+\tools\audiveris\app\crystal\32x32\actions\agt_runit.png | 2330 bytes
+\tools\audiveris\app\crystal\32x32\actions\agt_softwareD.png | 2426 bytes
+\tools\audiveris\app\crystal\32x32\actions\cancel.png | 1764 bytes
+\tools\audiveris\app\crystal\32x32\actions\cdcopy.png | 2359 bytes
+\tools\audiveris\app\crystal\32x32\actions\clear_left.png | 769 bytes
+\tools\audiveris\app\crystal\32x32\actions\db_update.png | 2713 bytes
+\tools\audiveris\app\crystal\32x32\actions\documentinfo.png | 2175 bytes
+\tools\audiveris\app\crystal\32x32\actions\down.png | 1180 bytes
+\tools\audiveris\app\crystal\32x32\actions\editcopy.png | 1043 bytes
+\tools\audiveris\app\crystal\32x32\actions\editcut.png | 1195 bytes
+\tools\audiveris\app\crystal\32x32\actions\editdelete.png | 2411 bytes
+\tools\audiveris\app\crystal\32x32\actions\edit_add.png | 1478 bytes
+\tools\audiveris\app\crystal\32x32\actions\edit_remove.png | 865 bytes
+\tools\audiveris\app\crystal\32x32\actions\exit.png | 2352 bytes
+\tools\audiveris\app\crystal\32x32\actions\fileexport.png | 2206 bytes
+
+--- build ---
+\build\NowPianoV3\Analysis-00.toc | 5554507 bytes
+\build\NowPianoV3\base_library.zip | 1443565 bytes
+\build\NowPianoV3\COLLECT-00.toc | 2378079 bytes
+\build\NowPianoV3\EXE-00.toc | 4582 bytes
+\build\NowPianoV3\NowPianoV3.exe | 38294981 bytes
+\build\NowPianoV3\NowPianoV3.pkg | 37785029 bytes
+\build\NowPianoV3\PKG-00.toc | 2911 bytes
+\build\NowPianoV3\PYZ-00.pyz | 37747326 bytes
+\build\NowPianoV3\PYZ-00.toc | 949355 bytes
+\build\NowPianoV3\warn-NowPianoV3.txt | 82448 bytes
+\build\NowPianoV3\xref-NowPianoV3.html | 11740857 bytes
+\build\NowPianoV3\localpycs\pyimod01_archive.pyc | 5437 bytes
+\build\NowPianoV3\localpycs\pyimod02_importers.pyc | 34019 bytes
+\build\NowPianoV3\localpycs\pyimod03_ctypes.pyc | 7032 bytes
+\build\NowPianoV3\localpycs\pyimod04_pywin32.pyc | 1939 bytes
+\build\NowPianoV3\localpycs\struct.pyc | 360 bytes
+
+--- dist ---
+\dist\NowPianoV3\NowPianoV3.exe | 38294981 bytes
+\dist\NowPianoV3\assets\piano.ico | 200974 bytes
+\dist\NowPianoV3\soundfonts\Arachno_SoundFont_Version_1.0.sf2 | 155405818 bytes
+\dist\NowPianoV3\soundfonts\FluidR3_GM.sf2 | 148398306 bytes
+\dist\NowPianoV3\tools\audiveris\Audiveris.exe | 536576 bytes
+\dist\NowPianoV3\tools\audiveris\app\.package | 9 bytes
+\dist\NowPianoV3\tools\audiveris\app\angus-activation-2.0.2.jar | 27050 bytes
+\dist\NowPianoV3\tools\audiveris\app\apfloat-1.10.1.jar | 556428 bytes
+\dist\NowPianoV3\tools\audiveris\app\args4j-2.33.jar | 155379 bytes
+\dist\NowPianoV3\tools\audiveris\app\Audiveris.cfg | 2889 bytes
+\dist\NowPianoV3\tools\audiveris\app\Audiveris.class | 420 bytes
+\dist\NowPianoV3\tools\audiveris\app\audiveris.jar | 5772753 bytes
+\dist\NowPianoV3\tools\audiveris\app\bsaf-1.9.2.jar | 192640 bytes
+\dist\NowPianoV3\tools\audiveris\app\commonmark-0.27.0.jar | 217536 bytes
+\dist\NowPianoV3\tools\audiveris\app\commons-io-2.16.1.jar | 508826 bytes
+\dist\NowPianoV3\tools\audiveris\app\commons-lang3-3.18.0.jar | 702952 bytes
+\dist\NowPianoV3\tools\audiveris\app\commons-logging-1.3.5.jar | 73737 bytes
+\dist\NowPianoV3\tools\audiveris\app\eventbus-1.4.jar | 82778 bytes
+\dist\NowPianoV3\tools\audiveris\app\fontbox-3.0.6.jar | 1644618 bytes
+\dist\NowPianoV3\tools\audiveris\app\github-api-1.330.jar | 711379 bytes
+\dist\NowPianoV3\tools\audiveris\app\ij-1.54p.jar | 2586953 bytes
+\dist\NowPianoV3\tools\audiveris\app\istack-commons-runtime-4.1.2.jar | 25788 bytes
+\dist\NowPianoV3\tools\audiveris\app\itextpdf-5.5.13.2.jar | 2331438 bytes
+\dist\NowPianoV3\tools\audiveris\app\jackson-annotations-2.20.jar | 79195 bytes
+\dist\NowPianoV3\tools\audiveris\app\jackson-core-2.20.0.jar | 593063 bytes
+\dist\NowPianoV3\tools\audiveris\app\jackson-databind-2.20.0.jar | 1688471 bytes
+\dist\NowPianoV3\tools\audiveris\app\jai-core-1.1.3.jar | 1900631 bytes
+\dist\NowPianoV3\tools\audiveris\app\jai-imageio-core-1.4.0.jar | 628053 bytes
+\dist\NowPianoV3\tools\audiveris\app\jai-imageio-jpeg2000-1.4.0.jar | 489144 bytes
+\dist\NowPianoV3\tools\audiveris\app\jakarta.activation-api-2.1.3.jar | 66514 bytes
+\dist\NowPianoV3\tools\audiveris\app\jakarta.xml.bind-api-4.0.2.jar | 131033 bytes
+\dist\NowPianoV3\tools\audiveris\app\jama-1.0.3.jar | 37424 bytes
+\dist\NowPianoV3\tools\audiveris\app\javacpp-1.5.13.jar | 526511 bytes
+\dist\NowPianoV3\tools\audiveris\app\javassist-3.28.0-GA.jar | 851531 bytes
+\dist\NowPianoV3\tools\audiveris\app\javax.activation-api-1.2.0.jar | 56674 bytes
+\dist\NowPianoV3\tools\audiveris\app\jaxb-api-2.3.1.jar | 128076 bytes
+\dist\NowPianoV3\tools\audiveris\app\jaxb-core-2.3.0.1.jar | 254858 bytes
+\dist\NowPianoV3\tools\audiveris\app\jaxb-core-4.0.5.jar | 138682 bytes
+\dist\NowPianoV3\tools\audiveris\app\jaxb-impl-2.3.1.jar | 1099204 bytes
+\dist\NowPianoV3\tools\audiveris\app\jaxb-runtime-4.0.5.jar | 920213 bytes
+\dist\NowPianoV3\tools\audiveris\app\jbig2-imageio-3.0.4.jar | 143798 bytes
+\dist\NowPianoV3\tools\audiveris\app\jcip-annotations-1.0.jar | 2254 bytes
+\dist\NowPianoV3\tools\audiveris\app\jfreechart-1.5.6.jar | 1652288 bytes
+\dist\NowPianoV3\tools\audiveris\app\jgoodies-common-1.8.1.jar | 37807 bytes
+\dist\NowPianoV3\tools\audiveris\app\jgoodies-forms-1.9.0.jar | 135313 bytes
+\dist\NowPianoV3\tools\audiveris\app\jgoodies-looks-2.7.0.jar | 400791 bytes
+\dist\NowPianoV3\tools\audiveris\app\jgrapht-core-1.5.2.jar | 1267450 bytes
+\dist\NowPianoV3\tools\audiveris\app\jheaps-0.14.jar | 153258 bytes
+\dist\NowPianoV3\tools\audiveris\app\jna-5.14.0.jar | 1878533 bytes
+\dist\NowPianoV3\tools\audiveris\app\jsr305-3.0.2.jar | 19936 bytes
+\dist\NowPianoV3\tools\audiveris\app\leptonica-1.87.0-1.5.13-windows-x86_64.jar | 5353484 bytes
+\dist\NowPianoV3\tools\audiveris\app\leptonica-1.87.0-1.5.13.jar | 164610 bytes
+\dist\NowPianoV3\tools\audiveris\app\logback-classic-1.4.14.jar | 283517 bytes
+\dist\NowPianoV3\tools\audiveris\app\logback-core-1.4.14.jar | 597229 bytes
+\dist\NowPianoV3\tools\audiveris\app\org.apache.commons.io-2.4.jar | 175491 bytes
+\dist\NowPianoV3\tools\audiveris\app\pdfbox-3.0.6.jar | 2058310 bytes
+\dist\NowPianoV3\tools\audiveris\app\pdfbox-io-3.0.6.jar | 47746 bytes
+\dist\NowPianoV3\tools\audiveris\app\proxymusic-4.0.3.jar | 540450 bytes
+\dist\NowPianoV3\tools\audiveris\app\reflections-0.10.2.jar | 130398 bytes
+\dist\NowPianoV3\tools\audiveris\app\slf4j-api-2.0.17.jar | 69908 bytes
+\dist\NowPianoV3\tools\audiveris\app\tesseract-5.5.2-1.5.13-windows-x86_64.jar | 2097134 bytes
+\dist\NowPianoV3\tools\audiveris\app\tesseract-5.5.2-1.5.13.jar | 57596 bytes
+\dist\NowPianoV3\tools\audiveris\app\txw2-4.0.5.jar | 73266 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\1leftarrow.png | 867 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\1rightarrow.png | 983 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\2leftarrow.png | 1170 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\2rightarrow.png | 1261 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\add_group.png | 1514 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\agt_forum.png | 1248 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\agt_reload.png | 1166 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\agt_runit.png | 1476 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\agt_softwareD.png | 1408 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\cancel.png | 1379 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\cdcopy.png | 1514 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\clear_left.png | 217 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\db_update.png | 1544 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\documentinfo.png | 1486 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\down.png | 846 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\editcopy.png | 917 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\editcut.png | 1074 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\editdelete.png | 1324 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\edit_add.png | 611 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\edit_remove.png | 429 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\exit.png | 1395 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\fileexport.png | 1435 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\filesave.png | 1050 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\forward.png | 837 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\gohome.png | 1175 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\lin_agt_wrench.png | 1288 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\multimedia2.png | 1145 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\ok.png | 698 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\redo.png | 1071 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\reload.png | 1166 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\stop.png | 1391 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\tab.png | 826 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\todo.png | 771 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\undo.png | 1194 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\up.png | 796 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\view_left_right.png | 548 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\view_text.png | 690 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\actions\view_top_bottom.png | 534 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\agent.png | 938 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\aktion.png | 1322 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\blockdevice.png | 1346 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\calc.png | 1014 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\clock.png | 1475 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\colors.png | 1324 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\error.png | 992 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\icons.png | 1421 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\kedit.png | 843 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\kfm.png | 1118 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\kjumpingcube.png | 1164 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\kmenuedit.png | 997 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\lassists.png | 1322 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\layer_input.png | 618 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\layer_input_output.png | 874 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\layer_output.png | 497 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\apps\software-development.png | 1408 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\devices\unmount_overlay.png | 245 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\filesystems\file.png | 425 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\filesystems\file_locked.png | 753 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\filesystems\folder_images.png | 1039 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\filesystems\folder_music.png | 1222 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\filesystems\trashcan_empty.png | 983 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\mimetypes\font_bitmap.png | 550 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\mimetypes\gettext.png | 920 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\mimetypes\log.png | 1030 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\mimetypes\man.png | 860 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\mimetypes\midi.png | 754 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\mimetypes\pdf.png | 956 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\mimetypes\shellscript.png | 814 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\22x22\mimetypes\trash.png | 1007 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\1leftarrow.png | 1378 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\1rightarrow.png | 1358 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\2leftarrow.png | 1957 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\2rightarrow.png | 1977 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\add_group.png | 2150 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\agt_forum.png | 1914 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\agt_reload.png | 2004 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\agt_runit.png | 2330 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\agt_softwareD.png | 2426 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\cancel.png | 1764 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\cdcopy.png | 2359 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\clear_left.png | 769 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\db_update.png | 2713 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\documentinfo.png | 2175 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\down.png | 1180 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\editcopy.png | 1043 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\editcut.png | 1195 bytes
+\dist\NowPianoV3\tools\audiveris\app\crystal\32x32\actions\editdelete.png | 2411 bytes
+
+--- installer_output ---
+\installer_output\NowPiano_V3_Setup.exe | 1511104715 bytes
+
+--- docs ---
+
+========== MAIN PYTHON FILES ==========
+
+--- run_v3.py ---
+SIZE: 3904 bytes
+LINES: 110
+KEYWORDS:
+import mido, rtmidi
+mido.set_backend('mido.backends.rtmidi')
+if "--run-homr" in sys.argv:
+sys.argv.remove("--run-homr")
+from homr.main import main as _hm
+_orig_export_midi = qt_audio.export_midi
+def _robust_export_midi(mxl_path: str, out_path: str, bpm=None) -> bool:
+if not out_path.lower().endswith((".mid", ".midi")):
+if _orig_export_midi(mxl_path, tmp_mid, bpm=bpm) and os.path.exists(tmp_mid) and os.path.getsize(tmp_mid) > 0:
+parsed = qt_audio.musicxml_to_events(mxl_path)
+mid = mido.MidiFile(ticks_per_beat=tpb)
+tr = mido.MidiTrack()
+note = max(0, min(127, int(getattr(ev, "midi", 60))))
+print("[midi] fallback export error:", e)
+qt_audio.export_midi = _robust_export_midi
+ui_themes.hook_qmainwindow()
+import academy_mode
+academy_mode.hook_academy()
+
+--- academy_mode.py ---
+SIZE: 79943 bytes
+LINES: 1576
+KEYWORDS:
+from solfeggio_mode import str_solf, generate_solfeggio_task
+from academy_i18n import tr
+def _make_woodblock_wav(freq: float, dur_ms: int = 38) -> bytes:
+from PyQt6.QtGui import QAction, QPainter, QColor, QPen, QFont, QPainterPath
+QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
+def midi_to_name(m: int) -> str:
+class LessonDiagram(QWidget):
+def __init__(self, parent=None):
+def set_mode(self, mode: str):
+def paintEvent(self, event):
+def set_step_notes(self, notes: list, active_notes: list, step_idx: int = 0):
+def _draw_brace(self, p: QPainter, x_right: float, y_top: float, y_bot: float):
+def _draw_treble_clef(self, p: QPainter, x: float, y_line2: float, step: float):
+def _draw_bass_clef(self, p: QPainter, x: float, y_line4: float, step: float):
+def _draw_single_note(self, p: QPainter, nx: float, ny: float, dur: float, stem_up: bool, is_cur: bool, dual: bool, is_solved: bool = False):
+def _draw_auto_staff(self, p: QPainter):
+def note_dia(m):
+lbl = tr("+".join(midi_to_name(x) for x in sorted(ns)))
+def _draw_mini_keys(self, p: QPainter, x0: int, y0: int, w_key: int, h_key: int, highlights: dict):
+def _draw_staff_base(self, p: QPainter, title: str, clef_symbol: str):
+def _draw_note_head(self, p: QPainter, x: int, y: float, label: str, color: str):
+def _draw_staff_lines(self, p: QPainter):
+def _draw_staff_spaces(self, p: QPainter):
+def _draw_staff_bass(self, p: QPainter):
+def _draw_hand_and_c(self, p: QPainter):
+def _draw_landmarks(self, p: QPainter):
+def _draw_steps_skips(self, p: QPainter):
+def _draw_fingers_legato(self, p: QPainter):
+def _draw_two_hands(self, p: QPainter):
+def _draw_sharps_flats(self, p: QPainter):
+def _draw_scale_thumb(self, p: QPainter):
+def _draw_chords(self, p: QPainter):
+def _draw_two_hands_elise(self, p: QPainter):
+class AcademyPanel(QFrame):
+def __init__(self, main_win: QMainWindow):
+self.completed = set(json.loads(self.settings.value("academy/completed", "[]")))
+self.setObjectName("AcademyPanel")
+self.setStyleSheet("#AcademyPanel{background:#FFF;border:2px solid #007AFF;border-radius:12px;margin:8px 12px;} QLabel{color:#1C1C1E;background:transparent;}")
+def _cur_grade(self):
+def _cur_quarter(self):
+def _cur_lessons(self):
+def _refresh_grades(self):
+def _refresh_quarters(self):
+def _refresh_lessons(self):
+def select_grade(self, g_idx: int):
+def select_quarter(self, q_idx: int):
+def prev_lesson(self):
+def next_lesson(self):
+def toggle_metronome(self, active: bool):
+def _worker():
+def _on_bpm_changed(self, val: int):
+def _on_metro_tick(self):
+def stop_demo(self, refresh_step: bool = True):
+def play_demo(self):
+def _on(ns=notes, rn=r_notes, ln=l_notes, s_i=idx, bass=has_new_bass, last=(idx == total - 1), h_ms=hold_ms):
+def _off(ns=notes):
+def _set_score_area_visible(self, visible: bool):
+def deactivate(self):
+act = getattr(self.win, "_academy_action", None)
+def activate(self):
+def _ensure_solf_ui(self):
+self.solf_ex_combo.currentIndexChanged.connect(self._start_solfeggio_task)
+self.btn_solf_new.clicked.connect(self._start_solfeggio_task)
+def _on_subject_changed(self, idx: int):
+self._start_solfeggio_task()
+def _start_solfeggio_task(self):
+task = generate_solfeggio_task(grade, ex_idx)
+def _prepare_solf_step(self):
+names = tr(" + ".join(midi_to_name(n) for n in sorted(vis_notes)))
+def _restart_current_task(self):
+def load_lesson(self, idx: int):
+self._start_solfeggio_task()
+def _prepare_step(self):
+self.settings.setValue("academy/completed", json.dumps(list(self.completed)))
+names = " + ".join(midi_to_name(n) for n in sorted(step["notes"]))
+def handle_note_input(self, note: int, velocity: int = 80):
+self.lbl_feedback.setText(tr(f"Резко ({midi_to_name(note)})! Сыграйте мягче"))
+self.lbl_feedback.setText(tr(f"Неточно ({midi_to_name(note)}) — попробуйте {arrow}"))
+expected = " + ".join(midi_to_name(n) for n in sorted(self.current_step_remaining))
+self.lbl_feedback.setText(tr(f"Ошибка ({midi_to_name(note)}). Нужно: {expected}"))
+def _ensure_academy_menu(win: QMainWindow, panel: AcademyPanel):
+menu_academy = mb.addMenu(cur_menu_title)
+act_toggle = QAction(tr("Открыть курс обучения ДМШ (1–10 классы)"), win)
+win._academy_action = act_toggle
+menu_academy.addAction(act_toggle)
+menu_academy.addSeparator()
+act_g = QAction(tr(g["name"]), win)
+menu_academy.addAction(act_g)
+menu_academy.addSeparator()
+act_reset = QAction(tr("Сбросить прогресс обучения"), win)
+act_reset.triggered.connect(lambda: (panel.completed.clear(), panel.settings.setValue("academy/completed", "[]"), panel._refresh_grades(), panel.load_lesson(0)))
+menu_academy.addAction(act_reset)
+act_open_solf = QAction(str_solf("mode_solf") + " (1–10)", win)
+act_open_solf.triggered.connect(lambda: (act_toggle.setChecked(True), (panel._ensure_solf_ui(), panel.mode_switch.setCurrentIndex(1), panel._start_solfeggio_task())))
+act_sg = QAction(f"🎵 {g_label}", win)
+act_sg.triggered.connect(lambda _, idx=gi: (act_toggle.setChecked(True), panel.grade_combo.setCurrentIndex(idx), (panel._ensure_solf_ui(), panel.mode_switch.setCurrentIndex(1), panel._start_solfeggio_task())))
+def _fix_native_language_actions(win: QMainWindow):
+def _global_academy_watcher():
+if isinstance(w, QMainWindow) and hasattr(w, "keyboard"):
+if not getattr(w, "_academy_panel", None):
+
+--- academy_i18n.py ---
+SIZE: 29408 bytes
+LINES: 381
+KEYWORDS:
+def get_cur_lang() -> str:
+"🎓 Обучение": "🎓 Academy",
+"Открыть курс обучения ДМШ (1–10 классы)": "Open Piano Academy (Grades 1–10)",
+"Сбросить прогресс обучения": "Reset Academy Progress",
+def tr(text: str) -> str:
+
+--- curriculum_10years.py ---
+SIZE: 27014 bytes
+LINES: 330
+KEYWORDS:
+def at(seq, i):
+def _st(left_seq, right_seq, dur: float = 1.0):
+def _tname(midi_root: int, is_minor: bool = False) -> str:
+return f"{at(NOTE_NAMES, midi_root % 12)} {'минор' if is_minor else 'мажор'}"
+def _build_lesson(grade: int, q_idx: int, l_idx: int) -> dict:
+def build_full_curriculum():
+
+--- lessons_db.py ---
+SIZE: 28391 bytes
+LINES: 337
+KEYWORDS:
+
+--- solfeggio_mode.py ---
+SIZE: 13200 bytes
+LINES: 119
+KEYWORDS:
+from academy_i18n import get_cur_lang
+"mode_solf": "🎵 Solfeggio & Ear Training",
+def str_solf(key: str, **kw) -> str:
+def generate_solfeggio_task(grade: int, ex_type: int) -> dict:
+
+--- ui_themes.py ---
+SIZE: 14244 bytes
+LINES: 291
+KEYWORDS:
+from PyQt6.QtGui import QAction
+from PyQt6.QtWidgets import QMainWindow, QMenuBar, QLabel, QWidget
+"QMainWindow,QWidget{background:#F2F2F7;color:#1C1C1E;font-family:'Segoe UI';}"
+"QToolBar{background:#F8F8FC;border-bottom:1px solid #E5E5EA;spacing:8px;padding:6px 12px;}"
+"QMainWindow{background-color:#FFFFFF;color:#1C1C1E;font-family:'Segoe UI';}"
+"QToolBar{background-color:#1A1F2B;color:#F1F5F9;border-bottom:1px solid #2D3548;spacing:8px;padding:6px 12px;}"
+def _fix_mojibake_str(s):
+def _patched_label_set_text(self, text):
+def _style_white_score_area(win):
+def _set_plates_visible(win, visible):
+def _clear_old_score_widgets(win):
+def _hide_duplicate_loading_label(win):
+def _watch_recognition_finish(win):
+def _hook_file_open_clear(win):
+for act in win.findChildren(QAction):
+def patched_drop(ev):
+def apply_skin(win, tid):
+def _populate_theme_menu(menu, win):
+a = QAction(labels[tid][lang], win)
+def _hook_direct_musicxml(win):
+def patched_pdf_worker(path, gen):
+if str(path).lower().endswith((".mxl", ".musicxml", ".xml")):
+res = qt_audio.musicxml_to_events(path)
+def hook_qmainwindow():
+def patched_add_menu(self, *args, **kwargs):
+orig_show = QMainWindow.show
+def patched_show(self, *args, **kwargs):
+QTimer.singleShot(45, lambda: _hook_direct_musicxml(self))
+QMainWindow.show = patched_show
+def _patched_painter_draw_text(self, *args, **kwargs):
+import academy_mode
+academy_mode.hook_academy()
+
+--- app\piano_qt.py ---
+NOT FOUND
+
+--- app\qt_audio.py ---
+NOT FOUND
+
+--- app\qt_midi_input.py ---
+NOT FOUND
+
+--- app\qt_midi_recorder.py ---
+NOT FOUND
+
+--- app\qt_pianoroll.py ---
+NOT FOUND
+
+--- app\qt_render.py ---
+NOT FOUND
+
+--- app\i18n.py ---
+NOT FOUND
+
+--- NowPianoV3.spec ---
+SIZE: 1814 bytes
+# -*- mode: python ; coding: utf-8 -*-
+from PyInstaller.utils.hooks import collect_all
+
+datas = [('app', 'app'), ('assets', 'assets'), ('soundfonts', 'soundfonts'), ('tools', 'tools'), ('models', 'models'), ('resources', 'resources'), ('docs', 'docs')]
+binaries = []
+hiddenimports = ['ui_themes', 'solfeggio_mode', 'academy_mode', 'curriculum_10years', 'academy_i18n', 'academy_mode', 'curriculum_10years', 'mido', 'mido.backends.rtmidi', 'rtmidi', 'i18n', 'qt_audio', 'qt_midi_input', 'qt_midi_recorder', 'qt_pianoroll', 'qt_render', 'updater']
+tmp_ret = collect_all('homr')
+datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
+tmp_ret = collect_all('musicxml')
+datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
+tmp_ret = collect_all('rapidocr')
+datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
+tmp_ret = collect_all('music21')
+datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
+
+
+a = Analysis(
+    ['run_v3.py'],
+    pathex=['.', 'app'],
+    binaries=binaries,
+    datas=datas,
+    hiddenimports=hiddenimports,
+    hookspath=[],
+    hooksconfig={},
+    runtime_hooks=[],
+    excludes=[],
+    noarchive=False,
+    optimize=0,
+)
+pyz = PYZ(a.pure)
+
+exe = EXE(
+    pyz,
+    a.scripts,
+    [],
+    exclude_binaries=True,
+    name='NowPianoV3',
+    debug=False,
+    bootloader_ignore_signals=False,
+    strip=False,
+    upx=True,
+    console=False,
+    disable_windowed_traceback=False,
+    argv_emulation=False,
+    target_arch=None,
+    codesign_identity=None,
+    entitlements_file=None,
+    icon=['resources/app_icon.ico'],
+)
+coll = COLLECT(
+    exe,
+    a.binaries,
+    a.datas,
+    strip=False,
+    upx=True,
+    upx_exclude=[],
+    name='NowPianoV3',
+)
+
+
+
+
+
+--- NowPiano_V3.iss ---
+SIZE: 1328 bytes
+[Setup]
+AppId={{8E9A4B21-7F3C-4D12-9A55-V3NOWPIANO2026}
+AppName=NowPiano V3
+AppVersion=3.0
+AppPublisher=BlaSla
+DefaultDirName={autopf}\NowPiano V3
+DefaultGroupName=NowPiano V3
+OutputDir=C:\NowPiano_V3\installer_output
+OutputBaseFilename=NowPiano_V3_Setup
+SetupIconFile=C:\NowPiano_V3\resources\app_icon.ico
+Compression=lzma2/fast
+SolidCompression=yes
+WizardStyle=modern
+PrivilegesRequired=admin
+
+[Languages]
+Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
+Name: "english"; MessagesFile: "compiler:Default.isl"
+
+[Tasks]
+Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"
+
+[Files]
+Source: "C:\NowPiano_V3\dist\NowPianoV3\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "C:\NowPiano_V3\musescore_portable_test_20261103\*"; DestDir: "{app}\musescore_portable_test_20261103"; Flags: ignoreversion recursesubdirs createallsubdirs
+
+[Icons]
+Name: "{group}\NowPiano V3"; Filename: "{app}\NowPianoV3.exe"; IconFilename: "{app}\_internal\resources\app_icon.ico"
+Name: "{autodesktop}\NowPiano V3"; Filename: "{app}\NowPianoV3.exe"; IconFilename: "{app}\_internal\resources\app_icon.ico"; Tasks: desktopicon
+
+[Run]
+Filename: "{app}\NowPianoV3.exe"; Description: "{cm:LaunchProgram,NowPiano V3}"; Flags: nowait postinstall skipifsilent
+
+========== PYTHON ENVIRONMENTS ==========
+
+--- SYSTEM PYTHON ---
+C:\Users\blazh\AppData\Local\Programs\Python\Python311\python.exe
+C:\Users\blazh\AppData\Local\Programs\Python\Python313\python.exe
+C:\Users\blazh\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Windows\py.exe
+
+========== EXE FILES ==========
+\build\NowPianoV3\NowPianoV3.exe | 38294981 bytes
+\dist\NowPianoV3\NowPianoV3.exe | 38294981 bytes
+\dist\NowPianoV3\tools\audiveris\Audiveris.exe | 536576 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\jabswitch.exe | 34816 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\jaccessinspector.exe | 96256 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\jaccesswalker.exe | 60416 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\java.exe | 39424 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\javaw.exe | 39424 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\keytool.exe | 13312 bytes
+\dist\NowPianoV3\tools\fluidsynth\bin\fluidsynth.exe | 229376 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdfattach.exe | 23040 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdfdetach.exe | 47104 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdffonts.exe | 26112 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdfimages.exe | 52736 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdfinfo.exe | 66048 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdfseparate.exe | 24064 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdftocairo.exe | 160256 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdftohtml.exe | 134144 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdftoppm.exe | 50176 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdftops.exe | 48640 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdftotext.exe | 71680 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\pdfunite.exe | 39936 bytes
+\dist\NowPianoV3\_internal\tools\audiveris\Audiveris.exe | 536576 bytes
+\dist\NowPianoV3\_internal\tools\audiveris\runtime\bin\jabswitch.exe | 34816 bytes
+\dist\NowPianoV3\_internal\tools\audiveris\runtime\bin\jaccessinspector.exe | 96256 bytes
+\dist\NowPianoV3\_internal\tools\audiveris\runtime\bin\jaccesswalker.exe | 60416 bytes
+\dist\NowPianoV3\_internal\tools\audiveris\runtime\bin\java.exe | 39424 bytes
+\dist\NowPianoV3\_internal\tools\audiveris\runtime\bin\javaw.exe | 39424 bytes
+\dist\NowPianoV3\_internal\tools\audiveris\runtime\bin\keytool.exe | 13312 bytes
+\dist\NowPianoV3\_internal\tools\fluidsynth\bin\fluidsynth.exe | 229376 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdfattach.exe | 23040 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdfdetach.exe | 47104 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdffonts.exe | 26112 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdfimages.exe | 52736 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdfinfo.exe | 66048 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdfseparate.exe | 24064 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdftocairo.exe | 160256 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdftohtml.exe | 134144 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdftoppm.exe | 50176 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdftops.exe | 48640 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdftotext.exe | 71680 bytes
+\dist\NowPianoV3\_internal\tools\poppler\Library\bin\pdfunite.exe | 39936 bytes
+\installer_output\NowPiano_V3_Setup.exe | 1511104715 bytes
+\musescore_portable_test_20261103\MuseScore 4\bin\crashpad_handler.exe | 800256 bytes
+\musescore_portable_test_20261103\MuseScore 4\bin\MuseScore4.exe | 150005248 bytes
+\tools\audiveris\Audiveris.exe | 536576 bytes
+\tools\audiveris\runtime\bin\jabswitch.exe | 34816 bytes
+\tools\audiveris\runtime\bin\jaccessinspector.exe | 96256 bytes
+\tools\audiveris\runtime\bin\jaccesswalker.exe | 60416 bytes
+\tools\audiveris\runtime\bin\java.exe | 39424 bytes
+\tools\audiveris\runtime\bin\javaw.exe | 39424 bytes
+\tools\audiveris\runtime\bin\keytool.exe | 13312 bytes
+\tools\fluidsynth\bin\fluidsynth.exe | 229376 bytes
+\tools\poppler\Library\bin\pdfattach.exe | 23040 bytes
+\tools\poppler\Library\bin\pdfdetach.exe | 47104 bytes
+\tools\poppler\Library\bin\pdffonts.exe | 26112 bytes
+\tools\poppler\Library\bin\pdfimages.exe | 52736 bytes
+\tools\poppler\Library\bin\pdfinfo.exe | 66048 bytes
+\tools\poppler\Library\bin\pdfseparate.exe | 24064 bytes
+\tools\poppler\Library\bin\pdftocairo.exe | 160256 bytes
+\tools\poppler\Library\bin\pdftohtml.exe | 134144 bytes
+\tools\poppler\Library\bin\pdftoppm.exe | 50176 bytes
+\tools\poppler\Library\bin\pdftops.exe | 48640 bytes
+\tools\poppler\Library\bin\pdftotext.exe | 71680 bytes
+\tools\poppler\Library\bin\pdfunite.exe | 39936 bytes
+
+========== DLL FILES ==========
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-console-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-console-l1-2-0.dll | 21960 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-datetime-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-debug-l1-1-0.dll | 21960 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-errorhandling-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-fibers-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-fibers-l1-1-1.dll | 21960 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-file-l1-1-0.dll | 26056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-file-l1-2-0.dll | 22072 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-file-l2-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-handle-l1-1-0.dll | 22072 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-heap-l1-1-0.dll | 22072 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-interlocked-l1-1-0.dll | 22072 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-kernel32-legacy-l1-1-1.dll | 21960 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-libraryloader-l1-1-0.dll | 21960 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-localization-l1-2-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-memory-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-namedpipe-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-processenvironment-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-processthreads-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-processthreads-l1-1-1.dll | 22072 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-profile-l1-1-0.dll | 21944 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-rtlsupport-l1-1-0.dll | 21944 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-string-l1-1-0.dll | 22072 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-synch-l1-1-0.dll | 21944 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-synch-l1-2-0.dll | 22072 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-sysinfo-l1-1-0.dll | 21960 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-sysinfo-l1-2-0.dll | 21960 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-timezone-l1-1-0.dll | 21944 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-core-util-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-conio-l1-1-0.dll | 22072 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-convert-l1-1-0.dll | 26040 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-environment-l1-1-0.dll | 21944 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-filesystem-l1-1-0.dll | 21944 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-heap-l1-1-0.dll | 22056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-locale-l1-1-0.dll | 22072 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-math-l1-1-0.dll | 30248 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-multibyte-l1-1-0.dll | 30264 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-private-l1-1-0.dll | 75320 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-process-l1-1-0.dll | 21944 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-runtime-l1-1-0.dll | 26168 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-stdio-l1-1-0.dll | 26168 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-string-l1-1-0.dll | 26168 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-time-l1-1-0.dll | 21944 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\api-ms-win-crt-utility-l1-1-0.dll | 21944 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\awt.dll | 1404928 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\crcommon.dll | 36352 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\fontmanager.dll | 984576 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\freetype.dll | 547840 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\java.dll | 109056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\javaaccessbridge.dll | 295424 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\javajpeg.dll | 171008 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\jawt.dll | 10752 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\jimage.dll | 23040 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\jli.dll | 77312 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\jsound.dll | 51200 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\lcms.dll | 248320 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\mlib_image.dll | 501760 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\msvcp140.dll | 575056 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\net.dll | 49152 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\nio.dll | 70656 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\prefs.dll | 15360 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\simengine.dll | 16896 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\splashscreen.dll | 199680 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\syslookup.dll | 17408 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\ucrtbase.dll | 1357256 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\vcruntime140.dll | 119888 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\vcruntime140_1.dll | 49640 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\verify.dll | 44544 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\windowsaccessbridge-64.dll | 61952 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\zip.dll | 71680 bytes
+\dist\NowPianoV3\tools\audiveris\runtime\bin\server\jvm.dll | 15535104 bytes
+\dist\NowPianoV3\tools\fluidsynth\bin\libfluidsynth-3.dll | 895488 bytes
+\dist\NowPianoV3\tools\fluidsynth\bin\SDL3.dll | 2453504 bytes
+\dist\NowPianoV3\tools\fluidsynth\bin\sndfile.dll | 2603520 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-console-l1-1-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-console-l1-2-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-datetime-l1-1-0.dll | 22896 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-debug-l1-1-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-errorhandling-l1-1-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-fibers-l1-1-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-fibers-l1-1-1.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-file-l1-1-0.dll | 27008 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-file-l1-2-0.dll | 22888 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-file-l2-1-0.dll | 22912 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-handle-l1-1-0.dll | 22896 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-heap-l1-1-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-interlocked-l1-1-0.dll | 22888 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-kernel32-legacy-l1-1-1.dll | 22888 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-libraryloader-l1-1-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-localization-l1-2-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-memory-l1-1-0.dll | 22896 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-namedpipe-l1-1-0.dll | 22888 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-processenvironment-l1-1-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-processthreads-l1-1-0.dll | 22912 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-processthreads-l1-1-1.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-profile-l1-1-0.dll | 22872 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-rtlsupport-l1-1-0.dll | 22888 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-string-l1-1-0.dll | 22896 bytes
+\dist\NowPianoV3\tools\poppler\Library\bin\api-ms-win-core-synch-l1-1-0.dll | 22896 bytes
+
+========== SPEC / INSTALLER CHECK ==========
+
+--- NowPianoV3.spec ---
+# -*- mode: python ; coding: utf-8 -*-
+from PyInstaller.utils.hooks import collect_all
+
+datas = [('app', 'app'), ('assets', 'assets'), ('soundfonts', 'soundfonts'), ('tools', 'tools'), ('models', 'models'), ('resources', 'resources'), ('docs', 'docs')]
+binaries = []
+hiddenimports = ['ui_themes', 'solfeggio_mode', 'academy_mode', 'curriculum_10years', 'academy_i18n', 'academy_mode', 'curriculum_10years', 'mido', 'mido.backends.rtmidi', 'rtmidi', 'i18n', 'qt_audio', 'qt_midi_input', 'qt_midi_recorder', 'qt_pianoroll', 'qt_render', 'updater']
+tmp_ret = collect_all('homr')
+datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
+tmp_ret = collect_all('musicxml')
+datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
+tmp_ret = collect_all('rapidocr')
+datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
+tmp_ret = collect_all('music21')
+datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
+
+
+a = Analysis(
+    ['run_v3.py'],
+    pathex=['.', 'app'],
+    binaries=binaries,
+    datas=datas,
+    hiddenimports=hiddenimports,
+    hookspath=[],
+    hooksconfig={},
+    runtime_hooks=[],
+    excludes=[],
+    noarchive=False,
+    optimize=0,
+)
+pyz = PYZ(a.pure)
+
+exe = EXE(
+    pyz,
+    a.scripts,
+    [],
+    exclude_binaries=True,
+    name='NowPianoV3',
+    debug=False,
+    bootloader_ignore_signals=False,
+    strip=False,
+    upx=True,
+    console=False,
+    disable_windowed_traceback=False,
+    argv_emulation=False,
+    target_arch=None,
+    codesign_identity=None,
+    entitlements_file=None,
+    icon=['resources/app_icon.ico'],
+)
+coll = COLLECT(
+    exe,
+    a.binaries,
+    a.datas,
+    strip=False,
+    upx=True,
+    upx_exclude=[],
+    name='NowPianoV3',
+)
+
+
+
+
+
+--- NowPiano_V3.iss ---
+[Setup]
+AppId={{8E9A4B21-7F3C-4D12-9A55-V3NOWPIANO2026}
+AppName=NowPiano V3
+AppVersion=3.0
+AppPublisher=BlaSla
+DefaultDirName={autopf}\NowPiano V3
+DefaultGroupName=NowPiano V3
+OutputDir=C:\NowPiano_V3\installer_output
+OutputBaseFilename=NowPiano_V3_Setup
+SetupIconFile=C:\NowPiano_V3\resources\app_icon.ico
+Compression=lzma2/fast
+SolidCompression=yes
+WizardStyle=modern
+PrivilegesRequired=admin
+
+[Languages]
+Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
+Name: "english"; MessagesFile: "compiler:Default.isl"
+
+[Tasks]
+Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"
+
+[Files]
+Source: "C:\NowPiano_V3\dist\NowPianoV3\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "C:\NowPiano_V3\musescore_portable_test_20261103\*"; DestDir: "{app}\musescore_portable_test_20261103"; Flags: ignoreversion recursesubdirs createallsubdirs
+
+[Icons]
+Name: "{group}\NowPiano V3"; Filename: "{app}\NowPianoV3.exe"; IconFilename: "{app}\_internal\resources\app_icon.ico"
+Name: "{autodesktop}\NowPiano V3"; Filename: "{app}\NowPianoV3.exe"; IconFilename: "{app}\_internal\resources\app_icon.ico"; Tasks: desktopicon
+
+[Run]
+Filename: "{app}\NowPianoV3.exe"; Description: "{cm:LaunchProgram,NowPiano V3}"; Flags: nowait postinstall skipifsilent
+
+========== FILE HASHES ==========
+run_v3.py | SHA256: B79D315233EAACDF4919767FD94A2F2C251C700F38C4EC7D6933209D6A258D90
+academy_mode.py | SHA256: 61B1B70F9C3FB58BC98C3AB0D2086B0A7996D553C29153DB6C84692459D5F6A3
+solfeggio_mode.py | SHA256: 03D889D177C62D6E44404BC0D28927DF3401A3F8C56F59EE1612C7EE87BB2C8C
+NowPianoV3.spec | SHA256: 36BDE9C1A5024B08A0D81B6C3F94D74763A5073F849EDCBBFB0A51BA6A8BFFA5
+NowPiano_V3.iss | SHA256: DABE155471325D2F4ACEBCB67FB48226EACD895CEC0C2247B61CFD9EC091C633
+
+========== AUDIT END ==========
