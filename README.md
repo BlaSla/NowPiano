@@ -10,6 +10,8 @@ Desktop piano learning suite, offline optical music recognition (OMR), smart acc
 
 ## ⬇ Скачать / Download / 下载 (v3.2 All-in-One)
 
+
+- **🧪 Бета-версия / Beta Release (v4.1.0-beta, 3D Piano Roll & Keyboard, ~1.0 GB):** 👉 [NowPiano_Setup.exe](https://github.com)
 * **Прямая загрузка / Direct Download (Windows 10/11 x64, ~1.12 GB):** 👉 [NowPiano_3.2_Setup.exe](https://github.com)
 * **Все релизы / All Releases / 所有版本:** https://github.com
 
