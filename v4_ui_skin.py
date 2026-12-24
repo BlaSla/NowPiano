@@ -287,13 +287,15 @@ class _V4NeonHeader(QFrame):
         mb = self.win.menuBar() if hasattr(self.win, "menuBar") else None
         if mb:
             for act in mb.actions():
-                if menu_kw.lower() in (act.text() or "").replace("&", "").lower():
+                act_t = (act.text() or "").replace("&", "").lower()
+                is_file_match = (menu_kw.lower() == "файл" and any(x in act_t for x in ("файл", "file", "文件")))
+                if is_file_match or menu_kw.lower() in act_t:
                     m = act.menu()
                     if m:
                         if menu_kw.lower() == "файл":
                             for sub in m.actions():
                                 st = (sub.text() or "").replace("&", "").lower()
-                                if any(k in st for k in ("открыть", "open", "загрузить")):
+                                if any(k in st for k in ("открыть", "open", "打开", "загрузить")):
                                     sub.trigger()
                                     return
                             if m.actions():
@@ -741,7 +743,7 @@ def attach_v4_skin(win):
     if getattr(win, "_v4_skin_applied", False):
         return
     win._v4_skin_applied = True
-    win.setWindowTitle("NowPiano V4.1")
+    win.setWindowTitle("NowPiano")
     win.setStyleSheet(V4_GLOBAL_QSS)
 
     # Style white score container with blue neon border & aligned width

@@ -1,3 +1,13 @@
+# _v4_tools_syspath_fix
+import os as _os, sys as _sys
+for _base in (
+    getattr(_sys, "_MEIPASS", ""),
+    _os.path.dirname(_os.path.abspath(__file__)),
+    _os.path.dirname(_sys.executable),
+    _os.path.join(_os.path.dirname(_sys.executable), "_internal"),
+):
+    if _base and _os.path.isdir(_os.path.join(_base, "tools")) and _base not in _sys.path:
+        _sys.path.insert(0, _base)
 # _v4_poppler_and_taskbar_patched
 try:
     import ctypes
