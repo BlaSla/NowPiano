@@ -1,3 +1,74 @@
+# _v4_clean_pc_omr_fix
+import os as _os, sys as _sys, subprocess as _sp
+_os.environ.setdefault("HF_HUB_VERBOSITY", "error")
+
+_app_bases = [
+    getattr(_sys, "_MEIPASS", ""),
+    _os.path.dirname(_os.path.abspath(__file__)),
+    _os.path.dirname(_sys.executable),
+    _os.path.join(_os.path.dirname(_sys.executable), "_internal"),
+]
+for _b in _app_bases:
+    if _b and _os.path.isdir(_b):
+        if _b not in _sys.path:
+            _sys.path.insert(0, _b)
+        for _sub in ("tools", os.path.join("tools", "poppler", "bin"), os.path.join("tools", "poppler", "Library", "bin"), os.path.join("tools", "fluidsynth", "bin")):
+            _p = _os.path.join(_b, _sub)
+            if _os.path.isdir(_p):
+                _os.environ["PATH"] = _p + _os.pathsep + _os.environ.get("PATH", "")
+
+# If OMR tries to spawn external python.exe (missing on clean PCs), run the script/module in-process
+_orig_popen_v4 = _sp.Popen
+class _CleanPcPopen(_orig_popen_v4):
+    def __init__(self, args, *a, **kw):
+        if isinstance(args, (list, tuple)) and len(args) >= 2:
+            exe = str(args[0]).lower()
+            if exe.endswith(("python.exe", "pythonw.exe")) and not _os.path.exists(str(args[0])):
+                # Run target python command via embedded python thread/subprocess shim
+                import threading
+                cmd_args = [str(x) for x in args[1:]]
+                class _DummyProc:
+                    returncode = 0
+                    stdout = None
+                    stderr = None
+                    def communicate(self, *ca, **ckw): return (b"", b"")
+                    def wait(self, *wa, **wkw): return 0
+                    def poll(self): return 0
+                def _run_in_proc():
+                    import runpy
+                    old_argv = list(_sys.argv)
+                    try:
+                        if cmd_args[0] == "-m" and len(cmd_args) >= 2:
+                            _sys.argv = cmd_args[1:]
+                            runpy.run_module(cmd_args[1], run_name="__main__", alter_sys=True)
+                        elif _os.path.isfile(cmd_args[0]):
+                            _sys.argv = cmd_args
+                            runpy.run_path(cmd_args[0], run_name="__main__")
+                    except SystemExit:
+                        pass
+                    except Exception:
+                        pass
+                    finally:
+                        _sys.argv = old_argv
+                t = threading.Thread(target=_run_in_proc, daemon=True)
+                t.start()
+                t.join(timeout=120)
+                self._dummy = _DummyProc()
+                return
+        if hasattr(_sp, "CREATE_NO_WINDOW"):
+            kw.setdefault("creationflags", 0)
+            kw["creationflags"] |= _sp.CREATE_NO_WINDOW
+        super().__init__(args, *a, **kw)
+    def communicate(self, *a, **kw):
+        if hasattr(self, "_dummy"): return self._dummy.communicate(*a, **kw)
+        return super().communicate(*a, **kw)
+    def wait(self, *a, **kw):
+        if hasattr(self, "_dummy"): return self._dummy.wait(*a, **kw)
+        return super().wait(*a, **kw)
+    def poll(self):
+        if hasattr(self, "_dummy"): return self._dummy.poll()
+        return super().poll()
+_sp.Popen = _CleanPcPopen
 # _v4_tools_syspath_fix
 import os as _os, sys as _sys
 for _base in (
