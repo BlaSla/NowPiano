@@ -1,3 +1,57 @@
+# _v4_poppler_and_taskbar_patched
+try:
+    import ctypes
+    ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("BlaSla.NowPiano.App.4.1")
+except Exception:
+    pass
+
+import os, sys, subprocess as _sp
+if hasattr(_sp, "CREATE_NO_WINDOW"):
+    _orig_popen = _sp.Popen
+    class _SilentPopen(_orig_popen):
+        def __init__(self, *args, **kwargs):
+            kwargs.setdefault("creationflags", 0)
+            kwargs["creationflags"] |= _sp.CREATE_NO_WINDOW
+            super().__init__(*args, **kwargs)
+    _sp.Popen = _SilentPopen
+
+_meipass = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+for _p in (_meipass, os.path.dirname(sys.executable), os.path.join(os.path.dirname(sys.executable), "_internal")):
+    if _p and os.path.isdir(_p) and _p not in sys.path:
+        sys.path.insert(0, _p)
+
+try:
+    _poppler_bin = None
+    for _r in (_meipass, os.path.dirname(os.path.abspath(__file__)), os.path.dirname(sys.executable), os.path.join(os.path.dirname(sys.executable), "_internal")):
+        if not _r or not os.path.isdir(_r):
+            continue
+        for _sub in (
+            os.path.join("tools", "poppler", "Library", "bin"),
+            os.path.join("tools", "poppler", "bin"),
+            os.path.join("poppler", "Library", "bin"),
+            os.path.join("poppler", "bin"),
+        ):
+            _cand = os.path.join(_r, _sub)
+            if os.path.isfile(os.path.join(_cand, "pdfinfo.exe")):
+                _poppler_bin = _cand
+                break
+        if _poppler_bin:
+            break
+    if _poppler_bin:
+        os.environ["PATH"] = _poppler_bin + os.pathsep + os.environ.get("PATH", "")
+        import pdf2image
+        _orig_cfp = pdf2image.convert_from_path
+        _orig_pifp = pdf2image.pdfinfo_from_path
+        def _v4_cfp(*a, **kw):
+            kw.setdefault("poppler_path", _poppler_bin)
+            return _orig_cfp(*a, **kw)
+        def _v4_pifp(*a, **kw):
+            kw.setdefault("poppler_path", _poppler_bin)
+            return _orig_pifp(*a, **kw)
+        pdf2image.convert_from_path = _v4_cfp
+        pdf2image.pdfinfo_from_path = _v4_pifp
+except Exception:
+    pass
 import os, sys
 if getattr(sys, "frozen", False):
     _meipass = getattr(sys, "_MEIPASS", os.path.dirname(sys.executable))
@@ -272,6 +326,13 @@ class _V3Popen(_orig_popen):
     def __init__(self, args, *a, **kw):
         if isinstance(args, (list, tuple)):
             args = [str(Path(__file__).resolve()) if "piano_qt.pyc" in str(x) else x for x in args]
+        if _os_r.name == "nt":
+            kw["creationflags"] = int(kw.get("creationflags", 0)) | 0x08000000
+            if kw.get("startupinfo") is None:
+                si = _sub_r.STARTUPINFO()
+                si.dwFlags |= _sub_r.STARTF_USESHOWWINDOW
+                si.wShowWindow = 0
+                kw["startupinfo"] = si
         super().__init__(args, *a, **kw)
 _sub_r.Popen = _V3Popen
 import os as _os_r, sys as _sys_r
@@ -299,6 +360,11 @@ def _v3_qp_sd(*args, **kwargs):
     return _orig_qp_sd(*args, **kwargs)
 _QP_r.startDetached = _v3_qp_sd
 
+try:
+    import v4_pianoroll_polish
+    v4_pianoroll_polish.install_pianoroll_polish()
+except Exception:
+    pass
 runpy.run_path(str(APP_DIR / "piano_qt.pyc"), run_name="__main__")
 
 

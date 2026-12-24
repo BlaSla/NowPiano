@@ -310,6 +310,11 @@ def _dock_academy_into_score_slot(win, ap):
                 ap.setGeometry(target_rect)
         ap.raise_()
     else:
+        pr = getattr(win, "pianoroll_view", None)
+        if pr is not None and pr.isVisible():
+            if sv is not None and sv.isVisible():
+                sv.hide()
+            return
         if not sv.isVisible():
             sv.show()
 def style_all_learning_modes(win):
@@ -997,3 +1002,160 @@ _orig_amt_icon = attach_modes_theme
 def attach_modes_theme(win):
     _apply_v4_window_icon(win)
     _orig_amt_icon(win)
+
+
+def _strip_midi_menu_actions(m):
+    try:
+        drop_keys = (
+            "начать запись", "пауза / продолжить", "пауза/продолжить", "завершить запись", "сохранить midi",
+            "start recording", "pause / resume", "pause/resume", "stop recording", "save midi",
+            "开始录制", "暂停/继续", "停止录制", "保存 midi"
+        )
+        for act in list(m.actions()):
+            at = (act.text() or "").strip().lower()
+            if any(k in at for k in drop_keys):
+                m.removeAction(act)
+        acts = m.actions()
+        while acts and acts[-1].isSeparator():
+            m.removeAction(acts[-1])
+            acts = m.actions()
+    except Exception:
+        pass
+
+def _clean_midi_dropdown_v4(win):
+    try:
+        from PyQt6.QtWidgets import QPushButton, QToolButton, QMenu
+        for obj in list(win.findChildren((QPushButton, QToolButton))) + list(win.findChildren(QMenu)):
+            m = obj if isinstance(obj, QMenu) else (obj.menu() if hasattr(obj, "menu") else None)
+            if m is not None:
+                _strip_midi_menu_actions(m)
+                if not getattr(m, "_v4_midi_clean_hooked", False):
+                    m._v4_midi_clean_hooked = True
+                    m.aboutToShow.connect(lambda menu=m: _strip_midi_menu_actions(menu))
+    except Exception:
+        pass
+
+_orig_salm_midi = style_all_learning_modes
+def style_all_learning_modes(win):
+    _orig_salm_midi(win)
+    _clean_midi_dropdown_v4(win)
+
+
+try:
+    from PyQt6.QtWidgets import QMenu as _V4QM
+    if not getattr(_V4QM, "_v4_qmenu_exec_patched", False):
+        _V4QM._v4_qmenu_exec_patched = True
+        _orig_qm_exec = _V4QM.exec
+        _orig_qm_popup = _V4QM.popup
+        def _v4_clean_any_menu(m):
+            try:
+                drop_keys = (
+                    "начать запись", "пауза / продолжить", "пауза/продолжить", "завершить запись", "сохранить midi",
+                    "start recording", "pause / resume", "pause/resume", "stop recording", "save midi",
+                    "开始录制", "暂停/继续", "停止录制", "保存 midi"
+                )
+                for act in list(m.actions()):
+                    at = (act.text() or "").strip().lower()
+                    if any(k in at for k in drop_keys):
+                        m.removeAction(act)
+                acts = m.actions()
+                while acts and acts[-1].isSeparator():
+                    m.removeAction(acts[-1])
+                    acts = m.actions()
+            except Exception:
+                pass
+        def _v4_qm_exec(self, *a, **kw):
+            _v4_clean_any_menu(self)
+            return _orig_qm_exec(self, *a, **kw)
+        def _v4_qm_popup(self, *a, **kw):
+            _v4_clean_any_menu(self)
+            return _orig_qm_popup(self, *a, **kw)
+        _V4QM.exec = _v4_qm_exec
+        _V4QM.popup = _v4_qm_popup
+except Exception:
+    pass
+
+
+try:
+    from PyQt6.QtWidgets import QMenu as _V4QM
+    from PyQt6.QtGui import QAction as _V4QA
+    def _v4_hide_rec_actions(m):
+        try:
+            drop_keys = (
+                "начать запись", "пауза / продолжить", "пауза/продолжить", "завершить запись", "сохранить midi",
+                "start recording", "pause / resume", "pause/resume", "stop recording", "save midi",
+                "开始录制", "暂停/继续", "停止录制", "保存 midi"
+            )
+            for act in list(m.actions()):
+                at = (act.text() or "").strip().lower()
+                if any(k in at for k in drop_keys):
+                    act.setVisible(False)
+                    act.setEnabled(False)
+                    m.removeAction(act)
+            acts = [a for a in m.actions() if a.isVisible()]
+            while acts and acts[-1].isSeparator():
+                acts[-1].setVisible(False)
+                m.removeAction(acts[-1])
+                acts = [a for a in m.actions() if a.isVisible()]
+        except Exception:
+            pass
+    if not getattr(_V4QM, "_v4_qm_patched2", False):
+        _V4QM._v4_qm_patched2 = True
+        _o_exec = _V4QM.exec
+        _o_popup = _V4QM.popup
+        def _p_exec(self, *a, **kw):
+            _v4_hide_rec_actions(self)
+            return _o_exec(self, *a, **kw)
+        def _p_popup(self, *a, **kw):
+            _v4_hide_rec_actions(self)
+            return _o_popup(self, *a, **kw)
+        _V4QM.exec = _p_exec
+        _V4QM.popup = _p_popup
+except Exception:
+    pass
+
+
+def _v4_open_btn_i18n_fix(win):
+    try:
+        import os, sys
+        from PyQt6.QtGui import QIcon
+        from PyQt6.QtWidgets import QPushButton, QToolButton, QApplication
+
+        if not getattr(win, "_v4_taskbar_ico_set", False):
+            for base in (getattr(sys, "_MEIPASS", ""), os.path.dirname(os.path.abspath(__file__)), os.path.dirname(sys.executable), os.path.join(os.path.dirname(sys.executable), "_internal")):
+                if not base:
+                    continue
+                p = os.path.join(base, "nowpiano_v41.ico")
+                if os.path.exists(p):
+                    ic = QIcon(p)
+                    if not ic.isNull():
+                        win.setWindowIcon(ic)
+                        if QApplication.instance() is not None:
+                            QApplication.instance().setWindowIcon(ic)
+                        win._v4_taskbar_ico_set = True
+                        break
+
+        open_fn = None
+        for attr in ("open_file", "_open_file", "on_open", "_on_open", "load_file", "open_dialog"):
+            fn = getattr(win, attr, None)
+            if callable(fn):
+                open_fn = fn
+                break
+
+        for b in win.findChildren((QPushButton, QToolButton)):
+            txt = (b.text() or "").strip()
+            if txt in ("Open", "打开", "Открыть") and not getattr(b, "_v4_open_i18n_ok", False):
+                b._v4_open_i18n_ok = True
+                if open_fn is not None:
+                    try:
+                        b.clicked.disconnect()
+                    except Exception:
+                        pass
+                    b.clicked.connect(lambda _=False, f=open_fn: f())
+    except Exception:
+        pass
+
+_orig_salm_open_i18n = style_all_learning_modes
+def style_all_learning_modes(win):
+    _orig_salm_open_i18n(win)
+    _v4_open_btn_i18n_fix(win)
